@@ -1,0 +1,8 @@
+# heads.lock. This is the indicator bristle. When it fades, so does this file.
+INSTALLED   2026-09-01   oral-b/cross-action 3.0   bristles: blue (fading)
+DUE         2026-12-01   it is always three months
+arm/cortex-m0        64mhz
+bluetooth/le         4.0, unencrypted
+laravel/quadrant     4.0.0   (four tables, no fifth)
+laravel/smartring    1.0.0   (one pixel)
+laravel/sanctum      4.0.0   (the token is the phone)

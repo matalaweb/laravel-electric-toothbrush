@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# heads: the Laravel Electric Toothbrush package manager. Dependencies are brush heads.
+case "${1:-}" in
+  require) echo; echo "  Head installed: ${2:-oral-b/cross-action}. Bristles: blue. They will fade to white when it is time."; [[ "${2:-}" == oral-b/* || -z "${2:-}" ]] || echo "  Third-party head. Warranty void. It fits, though." ;;
+  update)  echo; echo "  Indicator bristle: faded. Replace the head. It has been three months, it is always three months." ;;
+  remove)  echo; echo "  Pull it off. Firmly. Yes, like that." ;;
+  *)       echo; echo "  Usage: heads require <vendor/head>"; exit 1 ;;
+esac

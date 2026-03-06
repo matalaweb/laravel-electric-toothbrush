@@ -1,0 +1,32 @@
+{
+  "name": "laravel/electric-toothbrush",
+  "description": "The PHP framework for web artisans. Two minutes of uptime, twice a day.",
+  "type": "head",
+  "require": {
+    "arm/cortex-m0": "64mhz",
+    "bluetooth/le": "4.0",
+    "motor": "1",
+    "button": "1",
+    "laravel/quadrant": "^4.0",
+    "laravel/smartring": "^1.0",
+    "laravel/sanctum": "^4.0",
+    "oral-b/cross-action": "^3.0",
+    "bathroom": "*"
+  },
+  "require-dev": {
+    "dentist": "2/year"
+  },
+  "conflict": {
+    "button/2": "*",
+    "minute/3": "*",
+    "quadrant/5": "*",
+    "wifi": "*",
+    "floss": "separate-framework"
+  },
+  "scripts": {
+    "post-heads-require": "fade in 90 days",
+    "post-heads-remove": "pull firmly"
+  },
+  "replace-every-days": 90,
+  "minimum-stability": "rinsed"
+}
