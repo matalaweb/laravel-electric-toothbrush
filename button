@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# button: the Laravel Electric Toothbrush console. There is one button. Count the presses.
+#   ./button 1    Daily Clean   serve
+#   ./button 2    Sensitive     migrate (see Quadpacer)
+#   ./button 3    Whitening     optimize
+#   ./button 4    Gum Care      queue:work (runs on the dock)
+#   ./button 5    Tongue Clean  tinker
+#   ./button hold Off           down
+case "${1:-}" in
+  1) echo; echo "  ● Daily Clean"; echo "  Serving. Two minutes. Four quadrants. Buzz at each one." ;;
+  2) echo; echo "  ● Sensitive"; for q in "0:00  upper left ......... buzz" "0:30  upper right ........ buzz" "1:00  lower left ......... buzz" "1:30  lower right ........ buzz buzz buzz" "2:00  done. Smiley face."; do echo "  $q"; done ;;
+  3) echo; echo "  ● Whitening"; echo "  Optimized. The ring is slightly brighter. Nothing else changed." ;;
+  4) echo; echo "  ● Gum Care"; echo "  Place on the dock. Jobs will run for the next twenty-two hours." ;;
+  5) echo; echo "  ● Tongue Clean"; echo "  Nobody uses this one. The REPL is open. Say something." ;;
+  6) exec "$0" 1 ;;
+  hold) echo; echo "  ○ Off"; echo "  Maintenance mode. Also the only way to stop serve." ;;
+  *) echo; echo "  (nothing)"; echo; echo "  There is one button. Press it 1 to 5 times, or hold it. There is no --help; there was a sticker."; exit 1 ;;
+esac
