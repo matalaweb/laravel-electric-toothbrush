@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Laravel Electric Toothbrush - Two Minutes of Uptime, Twice a Day</title>
+<style>
+  :root { --tile:#E8F4F8; --grout:#D5E6EC; --ink:#1F2430; --blue:#2EB5EE; --red:#FF2D20; --grey:#9AA6B2; }
+  html, body { margin:0; background:var(--tile); background-image: linear-gradient(var(--grout) 2px, transparent 2px), linear-gradient(90deg, var(--grout) 2px, transparent 2px); background-size:70px 70px; }
+  body { display:grid; place-items:center; min-height:100vh; padding:28px 0; box-sizing:border-box; color:var(--ink); font: 14px/1.5 "Helvetica Neue", Arial, sans-serif; }
+  .mirror { width:760px; background:#fff; border:10px solid #fff; outline:2px solid var(--grey); border-radius:8px; box-shadow:0 24px 60px rgba(31,36,48,.18); padding:28px 34px; box-sizing:border-box; }
+  .hero img { width:100%; display:block; border-radius:6px; border:1px solid var(--grout); }
+  h1 { margin:18px 0 2px; font-size:30px; font-weight:900; }
+  h1 b { color:var(--red); }
+  .tag { margin:0; font-size:16px; color:#4A5568; }
+  h2 { font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--blue); margin:20px 0 6px; border-bottom:2px solid var(--grout); padding-bottom:4px; }
+  ul { margin:4px 0; padding-left:18px; } li { margin:3px 0; }
+  li b { color:var(--ink); }
+  .cols { display:grid; grid-template-columns:1fr 1fr; gap:0 28px; }
+  .chart { width:100%; display:block; border-radius:6px; border:1px solid var(--grout); margin-top:4px; }
+  .presses { display:grid; grid-template-columns:repeat(6,1fr); gap:8px; margin-top:8px; }
+  .press { border:2px solid var(--grey); border-radius:999px; padding:8px 4px; text-align:center; font-size:11px; font-weight:bold; }
+  .press small { display:block; font-weight:normal; color:#4A5568; font-size:10px; }
+  .press.on { border-color:var(--blue); box-shadow:0 0 0 4px rgba(46,181,238,.2); }
+  .ring { display:inline-block; width:10px; height:10px; border-radius:50%; background:#fff; border:2px solid var(--blue); box-shadow:0 0 8px var(--blue); vertical-align:middle; margin-right:6px; }
+  .ring.red { border-color:var(--red); box-shadow:0 0 8px var(--red); }
+  .btn { display:inline-block; margin:12px 8px 0 0; padding:7px 16px; background:var(--ink); color:#fff; text-decoration:none; font-weight:bold; border-radius:999px; font-size:12px; }
+  footer { margin-top:20px; border-top:2px solid var(--grout); padding-top:8px; font-size:11px; color:#4A5568; display:flex; justify-content:space-between; }
+  footer a { color:var(--ink); }
+</style>
+</head>
+<body>
+<main class="mirror">
+  <div class="hero"><img src="hero.svg" alt="An electric toothbrush with a glowing light ring beside a two-minute quadrant timer reading 0:47"></div>
+  <h1><b>Laravel</b> Electric Toothbrush</h1>
+  <p class="tag">The PHP framework for web artisans. Two minutes of uptime, twice a day. One button. Four tables. No third minute.</p>
+
+  <h2>The button</h2>
+  <div class="presses">
+    <div class="press on">1<small>serve</small></div>
+    <div class="press">2<small>migrate</small></div>
+    <div class="press">3<small>optimize</small></div>
+    <div class="press">4<small>queue:work</small></div>
+    <div class="press">5<small>tinker</small></div>
+    <div class="press">hold<small>down</small></div>
+  </div>
+
+  <div class="cols">
+    <section>
+      <h2>Everything you love, renamed</h2>
+      <ul>
+        <li><b>Button</b> replaces Artisan. There is one. Count the presses.</li>
+        <li><b>Quadrant ORM</b>: four tables, eight rows each, thirty seconds per table. No fifth.</li>
+        <li><b>SmartRing</b> replaces Blade. Views are a colour. <span class="ring"></span>white is 200, <span class="ring red"></span>red is 429.</li>
+        <li><b>Heads</b> replaces Composer. Replace every three months. The indicator bristle is the lock file.</li>
+        <li><b>Quadpacer</b> replaces migrations. Thirty seconds, then a buzz. You do not brush backwards.</li>
+        <li><b>Charging Dock</b> replaces queues. Twenty-two hours a day of throughput, unobserved.</li>
+        <li><b>Pressure Sensor</b> replaces exceptions. There is one. You pushed too hard.</li>
+        <li><b>Sanctum</b>, unchanged. The token is the phone.</li>
+      </ul>
+      <h2>Networking</h2>
+      <p>Bluetooth Low Energy and nothing else. A 31-byte advertisement every 100 ms, to everyone within 10 metres, unencrypted. Your neighbours know your quadrant. The phone app knows the rest and tells a server in another country.</p>
+      <h2>Install</h2>
+      <p>Step 1: Charge for sixteen hours.<br>Step 2: Press the button.<br>Step 3: It is running. It stops in two minutes, with a buzz. That is the deploy.</p>
+      <a class="btn" href="../README.md">Read the manual</a>
+      <a class="btn" href="#learn">From Plaque to Production</a>
+    </section>
+    <section>
+      <h2>Benchmarks</h2>
+      <img class="chart" src="benchmark.svg" alt="Laravel Electric Toothbrush: 240 seconds of uptime per day, the only one a dentist recommends">
+      <h2 id="learn">Learn: From Plaque to Production</h2>
+      <ul>
+        <li>Charging (16 h)</li>
+        <li>The Button (1 press)</li>
+        <li>Your First Quadrant (30 s)</li>
+        <li>Too Much Pressure (red)</li>
+        <li>Replacing the Head (every 3 months, forever)</li>
+      </ul>
+      <h2>Real</h2>
+      <p><code>welcome.py</code> scans for Oral-B advertisements with bleak and prints the state, quadrant and brushing time of every toothbrush in range. It needs no pairing, because the toothbrush never asked for any.</p>
+    </section>
+  </div>
+  <footer><span>A parody. Not affiliated with Laravel LLC, Oral-B, Procter &amp; Gamble, Philips, or your dentist.</span><span>Please rinse.</span></footer>
+</main>
+</body>
+</html>
