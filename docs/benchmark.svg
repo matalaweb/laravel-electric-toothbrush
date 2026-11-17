@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300" font-family="Helvetica Neue, Arial, sans-serif">
+<rect width="560" height="300" rx="6" fill="#E8F4F8"/>
+<text x="20" y="30" font-size="15" font-weight="900" fill="#1F2430">SECONDS OF UPTIME PER DAY</text>
+<text x="20" y="46" font-size="9" fill="#1F2430">Methodology: each framework was run for one day. Lower is healthier.</text>
+<text x="20" y="71" font-size="10" font-weight="bold" fill="#1F2430">Laravel (PHP)</text>
+<rect x="190" y="58" width="200" height="17" rx="8" fill="#FFFFFF" stroke="#9AA6B2"/>
+<rect x="190" y="58" width="200" height="17" rx="8" fill="#9AA6B2"/>
+<text x="398" y="70" font-size="9" fill="#1F2430">86,400  </text>
+<text x="20" y="98" font-size="10" font-weight="bold" fill="#1F2430">Laravel Go</text>
+<rect x="190" y="85" width="200" height="17" rx="8" fill="#FFFFFF" stroke="#9AA6B2"/>
+<rect x="190" y="85" width="200" height="17" rx="8" fill="#9AA6B2"/>
+<text x="398" y="97" font-size="9" fill="#1F2430">86,400  </text>
+<text x="20" y="125" font-size="10" font-weight="bold" fill="#1F2430">Laravel Rust</text>
+<rect x="190" y="112" width="200" height="17" rx="8" fill="#FFFFFF" stroke="#9AA6B2"/>
+<rect x="190" y="112" width="200" height="17" rx="8" fill="#9AA6B2"/>
+<text x="398" y="124" font-size="9" fill="#1F2430">86,400  </text>
+<text x="20" y="152" font-size="10" font-weight="bold" fill="#1F2430">Laravel HolyC</text>
+<rect x="190" y="139" width="200" height="17" rx="8" fill="#FFFFFF" stroke="#9AA6B2"/>
+<rect x="190" y="139" width="200" height="17" rx="8" fill="#9AA6B2"/>
+<text x="398" y="151" font-size="9" fill="#1F2430">86,400  nothing else is running</text>
+<text x="20" y="179" font-size="10" font-weight="bold" fill="#1F2430">Laravel AGC</text>
+<rect x="190" y="166" width="200" height="17" rx="8" fill="#FFFFFF" stroke="#9AA6B2"/>
+<rect x="190" y="166" width="200" height="17" rx="8" fill="#9AA6B2"/>
+<text x="398" y="178" font-size="9" fill="#1F2430">86,400  plus 2.6 s</text>
+<text x="20" y="206" font-size="10" font-weight="bold" fill="#1F2430">Laravel TI-83</text>
+<rect x="190" y="193" width="200" height="17" rx="8" fill="#FFFFFF" stroke="#9AA6B2"/>
+<rect x="190" y="193" width="6" height="17" rx="8" fill="#9AA6B2"/>
+<text x="204" y="205" font-size="9" fill="#1F2430">2,880  one class period</text>
+<text x="20" y="233" font-size="10" font-weight="bold" fill="#1F2430">Laravel Nintendogs</text>
+<rect x="190" y="220" width="200" height="17" rx="8" fill="#FFFFFF" stroke="#9AA6B2"/>
+<rect x="190" y="220" width="6" height="17" rx="8" fill="#9AA6B2"/>
+<text x="204" y="232" font-size="9" fill="#1F2430">900  then it ran away</text>
+<text x="20" y="260" font-size="10" font-weight="bold" fill="#1F2430">Laravel Electric Toothbrush</text>
+<rect x="190" y="247" width="200" height="17" rx="8" fill="#FFFFFF" stroke="#9AA6B2"/>
+<rect x="190" y="247" width="6" height="17" rx="8" fill="#2EB5EE"/>
+<text x="204" y="259" font-size="9" fill="#1F2430">240  recommended by dentists</text>
+<text x="20" y="288" font-size="9" fill="#1F2430">240 seconds, in two sessions, and the only framework in the comparison your dentist recommends.</text>
+</svg>
